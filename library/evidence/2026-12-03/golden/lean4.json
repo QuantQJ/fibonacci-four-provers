@@ -1,0 +1,19 @@
+{
+  "status": "verified",
+  "source": "library/golden/Lean/Example.lean",
+  "system": "lean4",
+  "example": "golden",
+  "checked_at": "2026-12-04T12:44:54.267507+00:00",
+  "source_sha256": "4eaf9089a8f0e3a3464037cb81700fca0be1324a66a76ab8937a3610e89351d6",
+  "dependency_manifest_sha256": "0f6d21f04613c441c3bfebb195894ee4cc5d47c31a8578764247383ec368dc7f",
+  "version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "command": [
+    "~/lean-toolchains/lean-4.35.0-darwin_aarch64/bin/lake",
+    "env",
+    "lean",
+    "/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-6l23rgw8/Fibonacci.lean"
+  ],
+  "build_seconds": 28.983,
+  "exit_code": 0,
+  "log": "library/evidence/2026-12-03/golden/lean4.log"
+}

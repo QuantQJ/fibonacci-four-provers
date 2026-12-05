@@ -1,0 +1,64 @@
+{
+  "systems": {
+    "lean4": {
+      "status": "verified",
+      "source": "~/rh-cross-prover-release/library/rh-interface/Lean/Example.lean",
+      "system": "lean4",
+      "example": "rh-interface",
+      "checked_at": "2026-12-04T06:45:14.323745+00:00",
+      "source_sha256": "b24f50fb0d8367e6707a3e5752296e00225a36b66c42dbdcfe77c272e991951d",
+      "dependency_manifest_sha256": "0f6d21f04613c441c3bfebb195894ee4cc5d47c31a8578764247383ec368dc7f",
+      "version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "~/lean-toolchains/lean-4.35.0-darwin_aarch64/bin/lake",
+        "env",
+        "lean",
+        "/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-0w5r9x5s/Fibonacci.lean"
+      ],
+      "exit_code": 0,
+      "log": "library/evidence/2026-12-04/rh-interface/lean4.log"
+    },
+    "coq": {
+      "status": "verified",
+      "source": "~/rh-cross-prover-release/library/rh-interface/Rocq/Example.v",
+      "system": "coq",
+      "example": "rh-interface",
+      "checked_at": "2026-12-04T06:46:09.094528+00:00",
+      "source_sha256": "ce8a74d35fe9284ee5e1b3c4bfb62c37412c4526b55fa01153549b8400b7a4fd",
+      "version": "The Rocq Prover, version 9.1.1\ncompiled with OCaml 5.4.0",
+      "command": [
+        "coqc",
+        "/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-nksukchz/Fibonacci.v"
+      ],
+      "exit_code": 0,
+      "assumptions": [
+        "ClassicalDedekindReals.sig_forall_dec",
+        "FunctionalExtensionality.functional_extensionality_dep"
+      ],
+      "log": "library/evidence/2026-12-04/rh-interface/coq.log"
+    },
+    "isabelle": {
+      "status": "verified",
+      "source": "~/rh-cross-prover-release/library/rh-interface/Isabelle/Example.thy",
+      "system": "isabelle",
+      "example": "rh-interface",
+      "checked_at": "2026-12-04T06:46:10.496533+00:00",
+      "source_sha256": "a21ed3d7fbb52b18665a833e77ea3922a6eb2c7fb213d7852cd4f73b9476179e",
+      "version": "Isabelle2025-2",
+      "command": [
+        "isabelle",
+        "build",
+        "-c",
+        "-D",
+        "/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-xx_yw6ir"
+      ],
+      "exit_code": 0,
+      "log": "library/evidence/2026-12-04/rh-interface/isabelle.log"
+    }
+  },
+  "verified_systems": 3,
+  "triple_certified": true,
+  "meaning": "Five portable conditional interface/algebra statements checked in three systems. Full analytic RH criterion not independently ported.",
+  "example": "rh-interface",
+  "verification_scope": "conditional_interface"
+}

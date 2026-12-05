@@ -1,0 +1,269 @@
+/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-ta199tr9/Fibonacci.lean:955:70: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-ta199tr9/Fibonacci.lean:957:28: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-ta199tr9/Fibonacci.lean:960:54: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-ta199tr9/Fibonacci.lean:955:70: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-ta199tr9/Fibonacci.lean:957:28: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-ta199tr9/Fibonacci.lean:960:54: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-ta199tr9/Fibonacci.lean:1017:27: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-ta199tr9/Fibonacci.lean:1020:27: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-ta199tr9/Fibonacci.lean:1017:27: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-ta199tr9/Fibonacci.lean:1020:27: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-ta199tr9/Fibonacci.lean:1033:8: warning: This simp argument is unused:
+  u
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [y, consecutive_product_norm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-ta199tr9/Fibonacci.lean:1050:58: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-ta199tr9/Fibonacci.lean:1050:58: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-ta199tr9/Fibonacci.lean:1083:82: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-ta199tr9/Fibonacci.lean:1083:82: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-ta199tr9/Fibonacci.lean:1102:45: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-ta199tr9/Fibonacci.lean:1102:59: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-ta199tr9/Fibonacci.lean:1103:45: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-ta199tr9/Fibonacci.lean:1103:59: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-ta199tr9/Fibonacci.lean:1102:45: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-ta199tr9/Fibonacci.lean:1102:59: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-ta199tr9/Fibonacci.lean:1103:45: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-ta199tr9/Fibonacci.lean:1103:59: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-ta199tr9/Fibonacci.lean:1192:41: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-ta199tr9/Fibonacci.lean:1194:36: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-ta199tr9/Fibonacci.lean:1192:41: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-ta199tr9/Fibonacci.lean:1194:36: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-ta199tr9/Fibonacci.lean:1232:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-ta199tr9/Fibonacci.lean:1233:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-ta199tr9/Fibonacci.lean:1234:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-ta199tr9/Fibonacci.lean:1235:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-ta199tr9/Fibonacci.lean:1232:32: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-ta199tr9/Fibonacci.lean:1233:32: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-ta199tr9/Fibonacci.lean:1234:32: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-ta199tr9/Fibonacci.lean:1235:32: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-ta199tr9/Fibonacci.lean:1243:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-ta199tr9/Fibonacci.lean:1245:78: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-ta199tr9/Fibonacci.lean:1243:64: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-ta199tr9/Fibonacci.lean:1245:78: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-ta199tr9/Fibonacci.lean:1572:26: warning: This simp argument is unused:
+  pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Nat.add_zero] at cut
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-ta199tr9/Fibonacci.lean:1574:30: warning: This simp argument is unused:
+  pow_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pow_zero, mul_one] at ret
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'PellLab.norm_composition' depends on axioms: [propext, Quot.sound]
+'PellLab.pell_compose' depends on axioms: [propext, Quot.sound]
+'PellLab.pell_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.pell_example' depends on axioms: [propext]
+'PellLab.power_norm' depends on axioms: [propext, Quot.sound]
+'PellLab.power_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.power_height_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.power_height_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.power_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.pell_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.pell_two_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.silver_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.silver_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.silver_even_power' depends on axioms: [propext, Quot.sound]
+'PellLab.silver_odd_norm' depends on axioms: [propext, Quot.sound]
+'PellLab.pell_two_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.pell_two_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.pell_two_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.near_norm' depends on axioms: [propext, Quot.sound]
+'PellLab.near_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.near_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.near_even_power' depends on axioms: [propext, Quot.sound]
+'PellLab.near_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.near_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.near_recurrence' depends on axioms: [propext]
+'PellLab.near_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.near_previous' depends on axioms: [propext]
+'PellLab.near_steps_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.near_index_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.near_index_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.near_ten_example' depends on axioms: [propext]
+'PellLab.below_norm' depends on axioms: [propext, Quot.sound]
+'PellLab.below_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.below_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.below_negative_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.below_recurrence' depends on axioms: [propext, Quot.sound]
+'PellLab.power_scale' depends on axioms: [propext]
+'PellLab.below_lift' depends on axioms: [propext, Quot.sound]
+'PellLab.near_height_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.near_below_correspondence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.below_fifteen_example' depends on axioms: [propext]
+'PellLab.below_chebyshev' depends on axioms: [propext, Quot.sound]
+'PellLab.pell_chebyshev_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.chebyshev_pell_identity' depends on axioms: [propext, Quot.sound]
+'PellLab.chebyshev_pell_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.near_even_chebyshev' depends on axioms: [propext, Quot.sound]
+'PellLab.pell_power_add' depends on axioms: [propext]
+'PellLab.pell_power_multiply_index' depends on axioms: [propext]
+'PellLab.chebyshev_composition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.chebyshev_triple_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.chebyshev_index_eighteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.pell_33_fundamental' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.smooth_index_nine_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.smooth_index_nine_factorization' depends on axioms: [propext]
+'PellLab.smooth_index_nine_prime_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_product_coordinates' depends on axioms: [propext, Quot.sound]
+'PellLab.consecutive_product_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_product_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_product_composition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_product_index_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_product_square_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_product_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_product_growth_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_product_height_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_product_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_product_support_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_product_add' depends on axioms: [propext]
+'PellLab.consecutive_product_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_product_odd_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_product_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_product_index_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_multiplier_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_multiplier_twos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_odd_dyadic_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_even_dyadic_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.dyadic_odd_divisibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_dyadic_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_dyadic_return_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_multiplier_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_multiplier_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_multiplier_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_branch_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.dyadic_root_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_dyadic_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.quadratic_lift_double' depends on axioms: [propext, Quot.sound]
+'PellLab.quadratic_lift_precision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.quadratic_lift_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_dyadic_root_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_lower_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.dyadic_square_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.dyadic_odd_square_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.dyadic_square_lift_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.dyadic_square_zero_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.dyadic_odd_square_existence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.weighted_square_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_product_subtract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_reflected_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_multiplier_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_multiplier_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_phase_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_signed_phase_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.residue_pair_first_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_lower_recurrence' depends on axioms: [propext]
+'PellLab.consecutive_lower_window_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_lower_window_origin' depends on axioms: [propext, Quot.sound]
+'PellLab.dyadic_odd_factor_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_weighted_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_lower_even_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_lower_window_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_scaled_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_lower_window_exact_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_lower_window_least_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_lower_window_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_lower_period_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_lower_period_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_lower_power_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_lower_period_one' depends on axioms: [propext, Quot.sound]
+'PellLab.consecutive_lower_period_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_lower_precision_preimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_lower_precision_plateaus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_lower_precision_degenerate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.signed_dyadic_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_lower_period_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.dyadic_neighbor_divides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_lower_parameter_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_lower_parameter_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_lower_parameter_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_lower_parameter_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.dyadic_half_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_lower_parameter_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.adjacent_block_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.consecutive_lower_parameter_enumeration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellLab.chebyshev_polynomial_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+

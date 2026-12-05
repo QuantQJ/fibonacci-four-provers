@@ -1,0 +1,78 @@
+{
+  "systems": {
+    "lean4": {
+      "status": "verified",
+      "source": "library/periods/Lean/Example.lean",
+      "system": "lean4",
+      "example": "periods",
+      "checked_at": "2026-12-04T17:37:47.370538+00:00",
+      "source_sha256": "bf579a873a25a6eeceb1003eae026e09213130e7c4c6641dbf76970ec79df692",
+      "dependency_manifest_sha256": "0f6d21f04613c441c3bfebb195894ee4cc5d47c31a8578764247383ec368dc7f",
+      "version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "~/lean-toolchains/lean-4.35.0-darwin_aarch64/bin/lake",
+        "env",
+        "lean",
+        "/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-b8zf8xf_/Fibonacci.lean"
+      ],
+      "build_seconds": 49.869,
+      "exit_code": 0,
+      "log": "library/evidence/2026-12-03/periods/lean4.log"
+    },
+    "coq": {
+      "status": "verified",
+      "source": "library/periods/Rocq/Example.v",
+      "system": "coq",
+      "example": "periods",
+      "checked_at": "2026-12-04T17:37:47.370780+00:00",
+      "source_sha256": "a6510ef57d5d443b58bceb1c9263763e6012f5c70304911b3b6aca0bb704ccf9",
+      "version": "The Rocq Prover, version 9.1.1\ncompiled with OCaml 5.4.0",
+      "command": [
+        "/opt/homebrew/bin/coqc",
+        "/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-pig0dyj3/Fibonacci.v"
+      ],
+      "build_seconds": 84.041,
+      "exit_code": 0,
+      "assumptions": [],
+      "log": "library/evidence/2026-12-03/periods/coq.log"
+    },
+    "isabelle": {
+      "status": "verified",
+      "source": "library/periods/Isabelle/Example.thy",
+      "system": "isabelle",
+      "example": "periods",
+      "checked_at": "2026-12-04T17:37:47.370955+00:00",
+      "source_sha256": "6f1c4f7cc2b4c36326dec8539176dd9d86df9be9dd6f40717cf5d04693597b48",
+      "version": "Isabelle2025-2",
+      "command": [
+        "isabelle",
+        "build",
+        "-c",
+        "-D",
+        "/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-qe491sxj"
+      ],
+      "build_seconds": 40.161,
+      "exit_code": 0,
+      "log": "library/evidence/2026-12-03/periods/isabelle.log"
+    },
+    "hol_light": {
+      "status": "verified",
+      "source": "library/periods/HOLLight/Example.ml",
+      "system": "hol_light",
+      "example": "periods",
+      "checked_at": "2026-12-04T17:37:47.371030+00:00",
+      "source_sha256": "9e385e4b34fdb5f91ca1fc10da048938d5f76ba6bf108f5b496f7eeb796fb952",
+      "version": "HOL Light version 3.1.0+ (commit ff7ffc7342651e8d367e83fb3e6d8bf9ffdb4c10)",
+      "command": [
+        "~/hol-light/hol.sh"
+      ],
+      "build_seconds": 112.494,
+      "exit_code": 0,
+      "log": "library/evidence/2026-12-03/periods/hol_light.log"
+    }
+  },
+  "verified_systems": 4,
+  "triple_certified": true,
+  "meaning": "Selected source builds and declared dependency audits passed only where status is verified. See library/README.md and COVERAGE.md for statement coverage.",
+  "example": "periods"
+}

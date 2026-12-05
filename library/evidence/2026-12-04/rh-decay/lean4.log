@@ -1,0 +1,5 @@
+'RHDecay.decay_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHDecay.two_term_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHDecay.rh_normalized_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHDecay.tail_contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+

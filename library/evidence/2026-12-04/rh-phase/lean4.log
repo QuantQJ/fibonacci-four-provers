@@ -1,0 +1,5 @@
+'RHPhase.cosine_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHPhase.phase_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHPhase.phase_contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHPhase.normalized_oscillation_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+

@@ -1,0 +1,3 @@
+session Fibonacci_Reference = HOL +
+  options [quick_and_dirty = false]
+  theories Certification

@@ -1,0 +1,21 @@
+{
+  "status": "verified",
+  "source": "library/sequence/Rocq/Example.v",
+  "system": "coq",
+  "example": "sequence",
+  "checked_at": "2026-12-04T15:38:31.032516+00:00",
+  "source_sha256": "e3fc6859d9c89872bace1606609d4d45e563009e08083752b0f905cbdd1f7257",
+  "version": "The Rocq Prover, version 9.1.1\ncompiled with OCaml 5.4.0",
+  "command": [
+    "/opt/homebrew/bin/coqc",
+    "/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-bav0me26/Fibonacci.v"
+  ],
+  "build_seconds": 53.55,
+  "exit_code": 0,
+  "assumptions": [
+    "ClassicalDedekindReals.sig_forall_dec",
+    "ClassicalDedekindReals.sig_not_dec",
+    "FunctionalExtensionality.functional_extensionality_dep"
+  ],
+  "log": "library/evidence/2026-12-03/sequence/coq.log"
+}

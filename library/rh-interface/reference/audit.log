@@ -1,0 +1,4 @@
+'FleetHeatPositivityRH.ordinates_real_of_heat_positivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FleetHeatPositivityRH.heat_positivity_of_RH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FleetHeatPositivityRH.RH_iff_heat_positivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FleetHeatPositivityRH.RH_iff_rhs_positivity' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,16 @@
+~/rh-cross-prover-release/library/rh-decay/reference/PatchedHeatCriterion.lean:244:21: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+~/rh-cross-prover-release/library/rh-decay/reference/PatchedHeatCriterion.lean:344:9: warning: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'RHDecayPatched.ordinates_real_of_heat_positivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHDecayPatched.RH_iff_heat_positivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHDecayPatched.RH_iff_rhs_positivity' depends on axioms: [propext, Classical.choice, Quot.sound]

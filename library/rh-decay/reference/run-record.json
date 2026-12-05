@@ -1,0 +1,16 @@
+{
+  "exit_code": 0,
+  "source_sha256": "17717d8fced351b1da1e757bdc68d520f7465b86e940228cd81d8e81977d0c79",
+  "original_source": "~/hp-wt/oai-exponent/FleetHeatPositivityRH.lean",
+  "original_sha256": "1b8de9962f2d07c8b8136d23ed4e44715ef553a8ea8a41ff4ab40f6797a8ece7",
+  "original_repository_head": "51d3c6e32bd16d4d3c5c0a33e8f17fe36618ec44",
+  "replacement": "Replace tendsto_bound 0 + eventual threshold extraction with RHDecay.rh_normalized_small, retaining hC0 nonnegativity. Namespace changed, portable RHDecay lemmas included.",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Fresh compilation of copied full heat-positivity module against existing compiled dependencies, not a complete dependency rebuild.",
+  "warnings": "Original proof emits deprecation/unused-variable warnings; exit code zero.",
+  "log": "patched-heat.log"
+}

@@ -1,0 +1,17 @@
+{
+  "status": "verified",
+  "source": "~/TheQuantum/fibonacci-formal/Isabelle/Certification.thy",
+  "system": "isabelle",
+  "checked_at": "2026-12-03T20:50:00.697638+00:00",
+  "source_sha256": "3e86102816bc0aa47f7598e250ac04da37db08bae25aa709f24bc412bf212793",
+  "version": "Isabelle2025-2",
+  "command": [
+    "isabelle",
+    "build",
+    "-c",
+    "-D",
+    "/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-blt_6s_s"
+  ],
+  "exit_code": 0,
+  "log": "~/fibonacci-review-2026-12-03/release-evidence/isabelle.log"
+}

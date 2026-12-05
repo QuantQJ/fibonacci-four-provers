@@ -1,0 +1,16 @@
+{
+  "exit_code": 0,
+  "source_sha256": "b1a978d79e7ecfc7398ab4fe88efd46e921551d442bc4e957412dcf09b1e1254",
+  "original_source": "~/hp-wt/oai-exponent/FleetHeatPositivityRH.lean",
+  "original_sha256": "1b8de9962f2d07c8b8136d23ed4e44715ef553a8ea8a41ff4ab40f6797a8ece7",
+  "original_repository_head": "51d3c6e32bd16d4d3c5c0a33e8f17fe36618ec44",
+  "replacement": "Original final block beginning at the bound tends to 0 replaced by RHPhase.normalized_oscillation_impossible, with hcard and original re_key_estimate. Portable decay/phase lemmas included; namespace renamed.",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Fresh copied-module compile against existing dependencies; not complete dependency rebuild.",
+  "warnings": "Original deprecation/unused-variable warnings retained.",
+  "log": "patched-heat.log"
+}

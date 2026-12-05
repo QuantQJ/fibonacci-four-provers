@@ -1,0 +1,17 @@
+{
+  "status": "verified",
+  "source": "library/periods/Rocq/Example.v",
+  "system": "coq",
+  "example": "periods",
+  "checked_at": "2026-12-04T17:37:47.370780+00:00",
+  "source_sha256": "a6510ef57d5d443b58bceb1c9263763e6012f5c70304911b3b6aca0bb704ccf9",
+  "version": "The Rocq Prover, version 9.1.1\ncompiled with OCaml 5.4.0",
+  "command": [
+    "/opt/homebrew/bin/coqc",
+    "/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-pig0dyj3/Fibonacci.v"
+  ],
+  "build_seconds": 84.041,
+  "exit_code": 0,
+  "assumptions": [],
+  "log": "library/evidence/2026-12-03/periods/coq.log"
+}

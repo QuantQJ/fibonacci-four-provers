@@ -1,0 +1,10 @@
+/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-g6xrpcr2/Fibonacci.lean:15:8: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp only [hu, hv, ih.1, ih.2]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'RecurrenceLab.recurrence_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecurrenceLab.zero_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecurrenceLab.scaled_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+

@@ -1,0 +1,81 @@
+{
+  "systems": {
+    "lean4": {
+      "status": "verified",
+      "source": "library/recurrence/Lean/Example.lean",
+      "system": "lean4",
+      "example": "recurrence",
+      "checked_at": "2026-12-04T07:00:44.261034+00:00",
+      "source_sha256": "575f559dab08c2e94b123da855d6d5f686c6fb700dfb2f5569c43abdbd3d6148",
+      "dependency_manifest_sha256": "0f6d21f04613c441c3bfebb195894ee4cc5d47c31a8578764247383ec368dc7f",
+      "version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "~/lean-toolchains/lean-4.35.0-darwin_aarch64/bin/lake",
+        "env",
+        "lean",
+        "/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-g6xrpcr2/Fibonacci.lean"
+      ],
+      "build_seconds": 16.308,
+      "exit_code": 0,
+      "log": "library/evidence/2026-12-03/recurrence/lean4.log"
+    },
+    "coq": {
+      "status": "verified",
+      "source": "library/recurrence/Rocq/Example.v",
+      "system": "coq",
+      "example": "recurrence",
+      "checked_at": "2026-12-04T07:00:06.659825+00:00",
+      "source_sha256": "c4599a58bea5e7f31d79b7589e088a65caac85f187eb01cbe759f36686a1741d",
+      "version": "The Rocq Prover, version 9.1.1\ncompiled with OCaml 5.4.0",
+      "command": [
+        "coqc",
+        "/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-dfien_rv/Fibonacci.v"
+      ],
+      "build_seconds": 0.78,
+      "exit_code": 0,
+      "assumptions": [
+        "ClassicalDedekindReals.sig_forall_dec",
+        "FunctionalExtensionality.functional_extensionality_dep"
+      ],
+      "log": "library/evidence/2026-12-03/recurrence/coq.log"
+    },
+    "isabelle": {
+      "status": "verified",
+      "source": "library/recurrence/Isabelle/Example.thy",
+      "system": "isabelle",
+      "example": "recurrence",
+      "checked_at": "2026-12-04T13:02:33.654406+00:00",
+      "source_sha256": "f531de8cd3413dfbda9fd1f7704281821a0ff27ae6d89c7085f3e02c6c7b2f69",
+      "version": "Isabelle2025-2",
+      "command": [
+        "isabelle",
+        "build",
+        "-c",
+        "-D",
+        "/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-w3jh58ll"
+      ],
+      "build_seconds": 4.421,
+      "exit_code": 0,
+      "log": "library/evidence/2026-12-03/recurrence/isabelle.log"
+    },
+    "hol_light": {
+      "status": "verified",
+      "source": "library/recurrence/HOLLight/Example.ml",
+      "system": "hol_light",
+      "example": "recurrence",
+      "checked_at": "2026-12-04T13:03:27.655445+00:00",
+      "source_sha256": "111f6ade23c741459411a013165d3aa9098d8f53bdbdedc5962feeeb9511f39b",
+      "version": "HOL Light version 3.1.0+ (commit ff7ffc7342651e8d367e83fb3e6d8bf9ffdb4c10)",
+      "command": [
+        "~/hol-light/hol.sh"
+      ],
+      "build_seconds": 48.701,
+      "exit_code": 0,
+      "log": "library/evidence/2026-12-03/recurrence/hol_light.log"
+    }
+  },
+  "verified_systems": 4,
+  "triple_certified": true,
+  "meaning": "Selected source builds and declared dependency audits passed only where status is verified. See library/README.md and COVERAGE.md for statement coverage.",
+  "example": "recurrence"
+}

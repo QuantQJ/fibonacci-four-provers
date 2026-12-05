@@ -1,0 +1,19 @@
+{
+  "status": "verified",
+  "source": "~/rh-cross-prover-release/library/rh-interface/Rocq/Example.v",
+  "system": "coq",
+  "example": "rh-interface",
+  "checked_at": "2026-12-04T06:46:09.094528+00:00",
+  "source_sha256": "ce8a74d35fe9284ee5e1b3c4bfb62c37412c4526b55fa01153549b8400b7a4fd",
+  "version": "The Rocq Prover, version 9.1.1\ncompiled with OCaml 5.4.0",
+  "command": [
+    "coqc",
+    "/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-nksukchz/Fibonacci.v"
+  ],
+  "exit_code": 0,
+  "assumptions": [
+    "ClassicalDedekindReals.sig_forall_dec",
+    "FunctionalExtensionality.functional_extensionality_dep"
+  ],
+  "log": "library/evidence/2026-12-04/rh-interface/coq.log"
+}

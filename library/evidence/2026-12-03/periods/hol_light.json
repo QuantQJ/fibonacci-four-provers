@@ -1,0 +1,15 @@
+{
+  "status": "verified",
+  "source": "library/periods/HOLLight/Example.ml",
+  "system": "hol_light",
+  "example": "periods",
+  "checked_at": "2026-12-04T17:37:47.371030+00:00",
+  "source_sha256": "9e385e4b34fdb5f91ca1fc10da048938d5f76ba6bf108f5b496f7eeb796fb952",
+  "version": "HOL Light version 3.1.0+ (commit ff7ffc7342651e8d367e83fb3e6d8bf9ffdb4c10)",
+  "command": [
+    "~/hol-light/hol.sh"
+  ],
+  "build_seconds": 112.494,
+  "exit_code": 0,
+  "log": "library/evidence/2026-12-03/periods/hol_light.log"
+}

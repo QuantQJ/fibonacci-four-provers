@@ -1,0 +1,19 @@
+{
+  "status": "verified",
+  "source": "~/TheQuantum/fibonacci-formal/Coq/Fibonacci_Diagonalization.v",
+  "system": "coq",
+  "checked_at": "2026-12-03T20:49:59.051754+00:00",
+  "source_sha256": "017dedea3f6d6366fa385041b5ebe1073ff2d248d376141ad36047e22d23c14e",
+  "version": "The Rocq Prover, version 9.1.1\ncompiled with OCaml 5.4.0",
+  "command": [
+    "coqc",
+    "/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-n4anpx24/Fibonacci.v"
+  ],
+  "exit_code": 0,
+  "assumptions": [
+    "ClassicalDedekindReals.sig_forall_dec",
+    "ClassicalDedekindReals.sig_not_dec",
+    "FunctionalExtensionality.functional_extensionality_dep"
+  ],
+  "log": "~/fibonacci-review-2026-12-03/release-evidence/coq.log"
+}

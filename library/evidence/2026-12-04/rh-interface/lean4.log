@@ -1,0 +1,6 @@
+'RHInterface.ordinate_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHInterface.heat_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHInterface.arithmetic_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHInterface.dominant_contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHInterface.shifted_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+

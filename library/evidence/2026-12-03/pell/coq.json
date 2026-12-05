@@ -1,0 +1,17 @@
+{
+  "status": "verified",
+  "source": "library/pell/Rocq/Example.v",
+  "system": "coq",
+  "example": "pell",
+  "checked_at": "2026-12-04T17:01:03.783093+00:00",
+  "source_sha256": "6260229155333473d6668ef4f6d0f353b900bed914eb46f49d152fd40d91c741",
+  "version": "The Rocq Prover, version 9.1.1\ncompiled with OCaml 5.4.0",
+  "command": [
+    "/opt/homebrew/bin/coqc",
+    "/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-d6u6398e/Fibonacci.v"
+  ],
+  "build_seconds": 21.697,
+  "exit_code": 0,
+  "assumptions": [],
+  "log": "library/evidence/2026-12-03/pell/coq.log"
+}

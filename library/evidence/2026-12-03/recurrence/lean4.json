@@ -1,0 +1,19 @@
+{
+  "status": "verified",
+  "source": "library/recurrence/Lean/Example.lean",
+  "system": "lean4",
+  "example": "recurrence",
+  "checked_at": "2026-12-04T07:00:44.261034+00:00",
+  "source_sha256": "575f559dab08c2e94b123da855d6d5f686c6fb700dfb2f5569c43abdbd3d6148",
+  "dependency_manifest_sha256": "0f6d21f04613c441c3bfebb195894ee4cc5d47c31a8578764247383ec368dc7f",
+  "version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "command": [
+    "~/lean-toolchains/lean-4.35.0-darwin_aarch64/bin/lake",
+    "env",
+    "lean",
+    "/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-g6xrpcr2/Fibonacci.lean"
+  ],
+  "build_seconds": 16.308,
+  "exit_code": 0,
+  "log": "library/evidence/2026-12-03/recurrence/lean4.log"
+}

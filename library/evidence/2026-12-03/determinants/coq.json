@@ -1,0 +1,17 @@
+{
+  "status": "verified",
+  "source": "library/determinants/Rocq/Example.v",
+  "system": "coq",
+  "example": "determinants",
+  "checked_at": "2026-12-04T09:48:55.706832+00:00",
+  "source_sha256": "147a7a94586ab29ca37e6a75460328877218dc56a00ca9ee6dd397958e66e724",
+  "version": "The Rocq Prover, version 9.1.1\ncompiled with OCaml 5.4.0",
+  "command": [
+    "/opt/homebrew/bin/coqc",
+    "/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-k8tvki9q/Fibonacci.v"
+  ],
+  "build_seconds": 4.52,
+  "exit_code": 0,
+  "assumptions": [],
+  "log": "library/evidence/2026-12-03/determinants/coq.log"
+}

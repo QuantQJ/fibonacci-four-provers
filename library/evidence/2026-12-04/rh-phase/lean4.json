@@ -1,0 +1,18 @@
+{
+  "status": "verified",
+  "source": "~/rh-cross-prover-release/library/rh-phase/Lean/Example.lean",
+  "system": "lean4",
+  "example": "rh-phase",
+  "checked_at": "2026-12-04T13:25:31.966207+00:00",
+  "source_sha256": "4f632f8ee291256e4a0e0d60ae4a4a59a2ea7451286eb9963a6f6b1921f7e3d7",
+  "dependency_manifest_sha256": "0f6d21f04613c441c3bfebb195894ee4cc5d47c31a8578764247383ec368dc7f",
+  "version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "command": [
+    "~/lean-toolchains/lean-4.35.0-darwin_aarch64/bin/lake",
+    "env",
+    "lean",
+    "/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-de_ty7i5/Fibonacci.lean"
+  ],
+  "exit_code": 0,
+  "log": "library/evidence/2026-12-04/rh-phase/lean4.log"
+}

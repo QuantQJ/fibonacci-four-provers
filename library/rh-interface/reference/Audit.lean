@@ -1,0 +1,5 @@
+import FleetHeatPositivityRH
+#print axioms FleetHeatPositivityRH.ordinates_real_of_heat_positivity
+#print axioms FleetHeatPositivityRH.heat_positivity_of_RH
+#print axioms FleetHeatPositivityRH.RH_iff_heat_positivity
+#print axioms FleetHeatPositivityRH.RH_iff_rhs_positivity

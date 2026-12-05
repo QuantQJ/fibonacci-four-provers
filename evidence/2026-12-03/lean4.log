@@ -1,0 +1,9 @@
+'Kerr.FibonacciDiagonalization.Certification.phi_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kerr.FibonacciDiagonalization.Certification.binet_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kerr.FibonacciDiagonalization.Certification.lucas_binet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kerr.FibonacciDiagonalization.Certification.cassini' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kerr.FibonacciDiagonalization.Certification.pell_lucas_fib' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kerr.FibonacciDiagonalization.Certification.fib_matrix_diagonalization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+

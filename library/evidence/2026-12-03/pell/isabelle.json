@@ -1,0 +1,19 @@
+{
+  "status": "verified",
+  "source": "library/pell/Isabelle/Example.thy",
+  "system": "isabelle",
+  "example": "pell",
+  "checked_at": "2026-12-04T17:01:37.835461+00:00",
+  "source_sha256": "290c1ef73a72dd69be1c591e10d34cd6f5650117f4fe6a38b99b67cc99cdca91",
+  "version": "Isabelle2025-2",
+  "command": [
+    "isabelle",
+    "build",
+    "-c",
+    "-D",
+    "/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-izcum8of"
+  ],
+  "build_seconds": 8.784,
+  "exit_code": 0,
+  "log": "library/evidence/2026-12-03/pell/isabelle.log"
+}

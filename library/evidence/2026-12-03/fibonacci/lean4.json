@@ -1,0 +1,19 @@
+{
+  "status": "verified",
+  "source": "Lean/Fibonacci_Diagonalization.lean",
+  "system": "lean4",
+  "example": "fibonacci",
+  "checked_at": "2026-12-04T13:15:21.321120+00:00",
+  "source_sha256": "8c2e6c5263fdc096f45c00edd44a43ba120150f56bce9043d539a0121e36689d",
+  "dependency_manifest_sha256": "0f6d21f04613c441c3bfebb195894ee4cc5d47c31a8578764247383ec368dc7f",
+  "version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "command": [
+    "~/lean-toolchains/lean-4.35.0-darwin_aarch64/bin/lake",
+    "env",
+    "lean",
+    "/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-xwfpf1aa/Fibonacci.lean"
+  ],
+  "build_seconds": 29.821,
+  "exit_code": 0,
+  "log": "library/evidence/2026-12-03/fibonacci/lean4.log"
+}

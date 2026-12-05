@@ -1,0 +1,18 @@
+{
+  "status": "verified",
+  "source": "~/rh-cross-prover-release/library/rh-interface/Isabelle/Example.thy",
+  "system": "isabelle",
+  "example": "rh-interface",
+  "checked_at": "2026-12-04T06:46:10.496533+00:00",
+  "source_sha256": "a21ed3d7fbb52b18665a833e77ea3922a6eb2c7fb213d7852cd4f73b9476179e",
+  "version": "Isabelle2025-2",
+  "command": [
+    "isabelle",
+    "build",
+    "-c",
+    "-D",
+    "/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-xx_yw6ir"
+  ],
+  "exit_code": 0,
+  "log": "library/evidence/2026-12-04/rh-interface/isabelle.log"
+}

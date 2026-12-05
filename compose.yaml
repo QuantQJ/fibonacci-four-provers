@@ -1,0 +1,11 @@
+services:
+  verify:
+    platform: linux/amd64
+    build:
+      context: reproducibility
+    volumes:
+      - .:/source:ro
+      - ./verification-output:/results
+      - mathlib:/dependencies
+volumes:
+  mathlib:

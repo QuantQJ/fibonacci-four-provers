@@ -1,0 +1,1141 @@
+{
+  "root": "FleetHeatPositivityRH",
+  "repository_head": "51d3c6e32bd16d4d3c5c0a33e8f17fe36618ec44",
+  "local_module_count": 119,
+  "local_source_lines": 20712,
+  "external_imports": [
+    "Mathlib"
+  ],
+  "modules": {
+    "FleetHeatPositivityRH": {
+      "source": "FleetHeatPositivityRH.lean",
+      "sha256": "1b8de9962f2d07c8b8136d23ed4e44715ef553a8ea8a41ff4ab40f6797a8ece7",
+      "imports": [
+        "FleetExponentLadder",
+        "FleetSquareBank"
+      ],
+      "lines": 316
+    },
+    "FleetExponentLadder": {
+      "source": "FleetExponentLadder.lean",
+      "sha256": "22c653e47b7a9d1518a9eb82017845f604f79e2c627cb41dfda6eefa8a44ec07",
+      "imports": [
+        "FleetPrimeTarget"
+      ],
+      "lines": 227
+    },
+    "FleetPrimeTarget": {
+      "source": "FleetPrimeTarget.lean",
+      "sha256": "f9e972fd6f25124cd33354c9b4c0c820e845af8ba231a35fd6d71c3855ca3f9f",
+      "imports": [
+        "FleetLowZeroFree"
+      ],
+      "lines": 68
+    },
+    "FleetLowZeroFree": {
+      "source": "FleetLowZeroFree.lean",
+      "sha256": "87d41c8b43e0b301f25c5513361f9f1ce9717086c27d85c1ab7e5150e163fdea",
+      "imports": [
+        "FleetPrimeOnlyRH",
+        "ZetaGrowthEM3",
+        "Mathlib"
+      ],
+      "lines": 142
+    },
+    "FleetPrimeOnlyRH": {
+      "source": "FleetPrimeOnlyRH.lean",
+      "sha256": "5e2fdaa2510b2b14040a16d40afb5a3b36f3cb4ebdf1971c8e4ec6e86e89057e",
+      "imports": [
+        "FleetPrimeSideConsequences",
+        "Mathlib"
+      ],
+      "lines": 496
+    },
+    "FleetPrimeSideConsequences": {
+      "source": "FleetPrimeSideConsequences.lean",
+      "sha256": "72c9a394e9e183c39efb03d26e7e59eead4a6aabb4154c5ef7be26c00ac226f7",
+      "imports": [
+        "FleetPrimePoleBoundRH",
+        "FleetRationalBankCriterion"
+      ],
+      "lines": 199
+    },
+    "FleetPrimePoleBoundRH": {
+      "source": "FleetPrimePoleBoundRH.lean",
+      "sha256": "ae01092caa2e01e63d29fe4c7ced1c33ef8f45a3074c907a4f2626a7ab275852",
+      "imports": [
+        "FleetArithmeticBoundRH",
+        "FleetGaussianDictionaryMember"
+      ],
+      "lines": 257
+    },
+    "FleetArithmeticBoundRH": {
+      "source": "FleetArithmeticBoundRH.lean",
+      "sha256": "802bbf65480251ab054c8ffc1fde5df64e19862d3720fbe1acf16b0c487cd350",
+      "imports": [
+        "FleetTraceBoundRH"
+      ],
+      "lines": 44
+    },
+    "FleetTraceBoundRH": {
+      "source": "FleetTraceBoundRH.lean",
+      "sha256": "af51f42ca5c1bd0bd332b69d0f149a72fa8385b7d7cf6d066a06b20f3e238a2c",
+      "imports": [
+        "OffLineDetection",
+        "GaussianTraceFormula"
+      ],
+      "lines": 238
+    },
+    "OffLineDetection": {
+      "source": "OffLineDetection.lean",
+      "sha256": "667e59252ecad895baf4f519fd8bcc5e6d07f05a6cb2afdce56e1595abf56bc6",
+      "imports": [
+        "GaussianTest",
+        "RealSideBound",
+        "ExpSumLowerBound",
+        "ZeroSumLimit",
+        "Reduction",
+        "ZetaStrip",
+        "Mathlib"
+      ],
+      "lines": 471
+    },
+    "GaussianTest": {
+      "source": "GaussianTest.lean",
+      "sha256": "a74e6e002acd620473348ade2dbfe0d5a5264f969026e37ff5fb5c847605fbe8",
+      "imports": [
+        "TestFunctions",
+        "Mathlib"
+      ],
+      "lines": 649
+    },
+    "TestFunctions": {
+      "source": "TestFunctions.lean",
+      "sha256": "26991327e549cbeb2758ff05b67c9f5a64eb3a6549f0bb1a2ee94754972819a1",
+      "imports": [
+        "Mathlib",
+        "Reduction",
+        "ExplicitFormula",
+        "HorizontalDecay"
+      ],
+      "lines": 464
+    },
+    "Reduction": {
+      "source": "Reduction.lean",
+      "sha256": "397fd54de4fe60a40c519e6225908f371717a3583d51de0a2611436745bf5969",
+      "imports": [
+        "Mathlib",
+        "ExplicitFormula"
+      ],
+      "lines": 216
+    },
+    "ExplicitFormula": {
+      "source": "ExplicitFormula.lean",
+      "sha256": "63a3ff34e38c1196889ddd92fe78403324cbe0fb19f723d2b7380255088b328f",
+      "imports": [
+        "Mathlib"
+      ],
+      "lines": 201
+    },
+    "HorizontalDecay": {
+      "source": "HorizontalDecay.lean",
+      "sha256": "19ae011962f29139c03c84701bfc11c00126ff9b4a5488bf384fe810552a5055",
+      "imports": [
+        "Mathlib"
+      ],
+      "lines": 126
+    },
+    "RealSideBound": {
+      "source": "RealSideBound.lean",
+      "sha256": "6fb690cfd5bc5a0362b692c78bd6f740aa58537071a34c63063906a615cf6678",
+      "imports": [
+        "Mathlib"
+      ],
+      "lines": 126
+    },
+    "ExpSumLowerBound": {
+      "source": "ExpSumLowerBound.lean",
+      "sha256": "58a89eae3b2800ec55b5fef6519075465d96a98316858e50ed29c507df0edf6e",
+      "imports": [
+        "Mathlib"
+      ],
+      "lines": 153
+    },
+    "ZeroSumLimit": {
+      "source": "ZeroSumLimit.lean",
+      "sha256": "e9003565b8bb200c188f94799784a6470c3f6de9fb5df284e7fc76d57c9d532b",
+      "imports": [
+        "PrincipalPartDischarge",
+        "ZeroDensityUnconditional",
+        "ZeroDensity",
+        "ZeroSumConvergence",
+        "ZerosCountable",
+        "FiniteZeros",
+        "ZetaStrip",
+        "TestFunctions",
+        "Reduction",
+        "Mathlib"
+      ],
+      "lines": 800
+    },
+    "PrincipalPartDischarge": {
+      "source": "PrincipalPartDischarge.lean",
+      "sha256": "5ad15c6cc709dbdb1fd78e863ba04b8f54e4a71f216f420ae870615559de868a",
+      "imports": [
+        "ContourShift",
+        "LogDerivResidue",
+        "ZetaLogDerivPole",
+        "Residue",
+        "RectangleResidue",
+        "ZetaStrip",
+        "ZerosCountable",
+        "Mathlib"
+      ],
+      "lines": 484
+    },
+    "ContourShift": {
+      "source": "ContourShift.lean",
+      "sha256": "230f5a2f74d1ddb9aea9f0de1fefdae4a34c26bbda25ec4fc43e6d5b3d051976",
+      "imports": [
+        "Residue",
+        "RectangleWinding",
+        "RectangleResidue",
+        "LogDerivResidue",
+        "ZetaLogDerivPole",
+        "ZetaStrip",
+        "Mathlib"
+      ],
+      "lines": 380
+    },
+    "Residue": {
+      "source": "Residue.lean",
+      "sha256": "06fb6d5156bf49ef9069d8d7a64122cd7a32fb2fded152e7c8a33f2fa17a86a7",
+      "imports": [
+        "Mathlib"
+      ],
+      "lines": 177
+    },
+    "RectangleWinding": {
+      "source": "RectangleWinding.lean",
+      "sha256": "3e4bf1fcb81bcace3852510f9d246dc6b682b48b8ed3e157ae742a7b9cad9e25",
+      "imports": [
+        "Mathlib"
+      ],
+      "lines": 212
+    },
+    "RectangleResidue": {
+      "source": "RectangleResidue.lean",
+      "sha256": "2e03951c0f8a912f88c847cf18c3ac0075d1d9a7a26a18763031bde09c69ed16",
+      "imports": [
+        "Residue",
+        "RectangleWinding"
+      ],
+      "lines": 166
+    },
+    "LogDerivResidue": {
+      "source": "LogDerivResidue.lean",
+      "sha256": "a80e4c50f64cb96e96422d521ad33c36954ee609d55e4f40e44d2ba405082bf8",
+      "imports": [
+        "Mathlib"
+      ],
+      "lines": 104
+    },
+    "ZetaLogDerivPole": {
+      "source": "ZetaLogDerivPole.lean",
+      "sha256": "f3962d356816fb42367e3e66ea4e2c2c7245bec3bf8c3b416e26337887f6d4db",
+      "imports": [
+        "Mathlib"
+      ],
+      "lines": 109
+    },
+    "ZetaStrip": {
+      "source": "ZetaStrip.lean",
+      "sha256": "d8c6b605bf405698cc21c353f76c06fba40388b780e97c2f66cd04542db41cf9",
+      "imports": [
+        "Mathlib",
+        "Reduction"
+      ],
+      "lines": 130
+    },
+    "ZerosCountable": {
+      "source": "ZerosCountable.lean",
+      "sha256": "970307271a812ceb2dc89cff54b79b8ae1351c32796ac0fde68eba966456a30e",
+      "imports": [
+        "Mathlib",
+        "Reduction"
+      ],
+      "lines": 118
+    },
+    "ZeroDensityUnconditional": {
+      "source": "ZeroDensityUnconditional.lean",
+      "sha256": "f86e6a2f9d1de38ce5373c3916839cb1fc1ee8f17a08594be2329c18db6ea128",
+      "imports": [
+        "ZeroDensity",
+        "ZetaGrowthNeg",
+        "ZetaLowerBound",
+        "Mathlib"
+      ],
+      "lines": 72
+    },
+    "ZeroDensity": {
+      "source": "ZeroDensity.lean",
+      "sha256": "78c393bc7a9665cea7babf95d532f3bb959064d1abb9cf9613d024d82ce7770d",
+      "imports": [
+        "Mathlib",
+        "Jensen",
+        "FiniteZeros",
+        "ZetaStrip",
+        "ZetaConj",
+        "ZeroSymmetry",
+        "ZetaGrowth",
+        "Reduction",
+        "ZerosCountable",
+        "ZeroSumConvergence"
+      ],
+      "lines": 635
+    },
+    "Jensen": {
+      "source": "Jensen.lean",
+      "sha256": "7629dc5e1ad6e54f66f912dfe80b78fb4eed5a6d4b89981fcd8851f27fb2e520",
+      "imports": [
+        "Mathlib"
+      ],
+      "lines": 696
+    },
+    "FiniteZeros": {
+      "source": "FiniteZeros.lean",
+      "sha256": "60bb948a5b1e2490509560e72fbd461619c810f1985828075fd4af2580671c03",
+      "imports": [
+        "Mathlib",
+        "Reduction",
+        "ZerosCountable"
+      ],
+      "lines": 104
+    },
+    "ZetaConj": {
+      "source": "ZetaConj.lean",
+      "sha256": "3722f36eb9f66242004ad9d793917e17e8c2dcb3d8f8ac67ec3ff0fa54a041bc",
+      "imports": [
+        "Mathlib",
+        "Reduction"
+      ],
+      "lines": 164
+    },
+    "ZeroSymmetry": {
+      "source": "ZeroSymmetry.lean",
+      "sha256": "0c3a5ef1f74cd86b7c28106d0226eb28ffd63c230af3f144062c3557ad1ea210",
+      "imports": [
+        "Mathlib",
+        "Reduction"
+      ],
+      "lines": 117
+    },
+    "ZetaGrowth": {
+      "source": "ZetaGrowth.lean",
+      "sha256": "42252a4c0a52c1ba31ba925293469850bb5c70ca0c174cc170b241767439aa14",
+      "imports": [
+        "Mathlib",
+        "ExplicitFormula"
+      ],
+      "lines": 654
+    },
+    "ZeroSumConvergence": {
+      "source": "ZeroSumConvergence.lean",
+      "sha256": "ba372b4f32d0b5d5bafc80e309b3383f98bb43bcfce8631b5b8a52f8e7e273f5",
+      "imports": [
+        "Mathlib"
+      ],
+      "lines": 191
+    },
+    "ZetaGrowthNeg": {
+      "source": "ZetaGrowthNeg.lean",
+      "sha256": "b6cfc7558371191a57584a463d81d7d60a758f7b55aea638f2ce5b898feefaf6",
+      "imports": [
+        "Mathlib",
+        "ZetaGrowth"
+      ],
+      "lines": 531
+    },
+    "ZetaLowerBound": {
+      "source": "ZetaLowerBound.lean",
+      "sha256": "0af2e8955c746b210d386fc932518ff90c60ccb526fbcda2166c79b05354b30d",
+      "imports": [
+        "Mathlib",
+        "ZetaGrowth"
+      ],
+      "lines": 217
+    },
+    "GaussianTraceFormula": {
+      "source": "GaussianTraceFormula.lean",
+      "sha256": "2de1ed3cbb71a88166f03ebf0e05eb3405f97650b8407a00b64cdf03c6f42f3f",
+      "imports": [
+        "GaussianTest",
+        "TraceInterface",
+        "ExplicitFormulaZeroSide",
+        "Mathlib"
+      ],
+      "lines": 386
+    },
+    "TraceInterface": {
+      "source": "TraceInterface.lean",
+      "sha256": "2a925cd58869b03f3e16c31a050b4e8b596e8cc38816e0fed5fed9b3619f5b0d",
+      "imports": [
+        "ExplicitFormulaZeroSide",
+        "Reduction",
+        "Mathlib"
+      ],
+      "lines": 146
+    },
+    "ExplicitFormulaZeroSide": {
+      "source": "ExplicitFormulaZeroSide.lean",
+      "sha256": "2455bd28534d2eb6bfa86acc6910fbbe487eaa027cac8af94acafd84b7f52c5d",
+      "imports": [
+        "PrincipalPartDischarge",
+        "SegmentIntegrability",
+        "HorizontalVanishingSeq",
+        "ZeroSumLimit",
+        "LeftLineBound",
+        "PrimeSideLaplace",
+        "LogDerivSegmentBound",
+        "TestFunctions",
+        "ExplicitFormula",
+        "ZetaStrip",
+        "Reduction",
+        "Mathlib"
+      ],
+      "lines": 418
+    },
+    "SegmentIntegrability": {
+      "source": "SegmentIntegrability.lean",
+      "sha256": "7da358ffdeac16ee0bc55d1dcedbd3102469036a0ba7f270a006f55b38382a2c",
+      "imports": [
+        "ContourShift",
+        "Residue",
+        "ZetaStrip",
+        "ZerosCountable",
+        "Mathlib"
+      ],
+      "lines": 289
+    },
+    "HorizontalVanishingSeq": {
+      "source": "HorizontalVanishingSeq.lean",
+      "sha256": "fa69215e982afce13597ddd24ff9e07744d0cd3fc71f87f7dbd79dfb2ab3308c",
+      "imports": [
+        "TestFunctions",
+        "HorizontalDecay",
+        "ZeroAvoidingHeights",
+        "SegmentBoundUnconditional",
+        "ZetaConj",
+        "Reduction",
+        "Mathlib"
+      ],
+      "lines": 322
+    },
+    "ZeroAvoidingHeights": {
+      "source": "ZeroAvoidingHeights.lean",
+      "sha256": "d50e2ead337d94c3d26fcdc74dd48f794606fd139cab14de8ed72a17ed6cc118",
+      "imports": [
+        "ZeroDensityUnconditional",
+        "ZeroDensity",
+        "FiniteZeros",
+        "Reduction",
+        "Mathlib"
+      ],
+      "lines": 149
+    },
+    "SegmentBoundUnconditional": {
+      "source": "SegmentBoundUnconditional.lean",
+      "sha256": "11c87125af255854d33de0a16091f4853910671d1238cdc628eb374a0d362b84",
+      "imports": [
+        "LogDerivSegmentBound",
+        "ZetaGrowthEM3",
+        "ZeroAvoidingHeights",
+        "Mathlib"
+      ],
+      "lines": 70
+    },
+    "LogDerivSegmentBound": {
+      "source": "LogDerivSegmentBound.lean",
+      "sha256": "1eb577a45223a9e6f15d3624c7a9a727fb1acf67b6af367b69a6dd7547c6d373",
+      "imports": [
+        "PartialFractions",
+        "ZeroDensityUnconditional",
+        "ZeroDensity",
+        "ZetaGrowth",
+        "ZetaGrowthNeg",
+        "ZetaLowerBound",
+        "FiniteZeros",
+        "ZetaStrip",
+        "Reduction",
+        "Mathlib"
+      ],
+      "lines": 801
+    },
+    "PartialFractions": {
+      "source": "PartialFractions.lean",
+      "sha256": "d3dbb1dd9ce49f2f1380da6dc92f7c8ade6b3a76253b628e3c96ba07b2581026",
+      "imports": [
+        "Jensen",
+        "Mathlib"
+      ],
+      "lines": 474
+    },
+    "ZetaGrowthEM3": {
+      "source": "ZetaGrowthEM3.lean",
+      "sha256": "12c59f40cad4bfb4169b3e6a5edc7c72e564d5cc40c676530271854974719af8",
+      "imports": [
+        "Mathlib",
+        "ZetaGrowth",
+        "ZetaGrowthNeg"
+      ],
+      "lines": 559
+    },
+    "LeftLineBound": {
+      "source": "LeftLineBound.lean",
+      "sha256": "1749fb2a1a013dfcc843d0fae6b953092ea42c5356644e8590ba5633c1ddf1c0",
+      "imports": [
+        "LogDerivSegmentBound",
+        "PartialFractions",
+        "ZeroDensityUnconditional",
+        "ZetaGrowthEM3",
+        "ZetaLowerBound",
+        "ZetaStrip",
+        "FiniteZeros",
+        "Jensen",
+        "Reduction",
+        "TestFunctions",
+        "Mathlib"
+      ],
+      "lines": 363
+    },
+    "PrimeSideLaplace": {
+      "source": "PrimeSideLaplace.lean",
+      "sha256": "a86fedf51080bec3e569199b5eedbd03d4fa9f4dee49126bbabe8c55df2f04eb",
+      "imports": [
+        "ExplicitFormula",
+        "TestFunctions",
+        "Mathlib"
+      ],
+      "lines": 298
+    },
+    "FleetGaussianDictionaryMember": {
+      "source": "FleetGaussianDictionaryMember.lean",
+      "sha256": "7ed3e80b1dfa80263b9fa0457871d6876b79da59fd2f4991085464b2e0e5d30b",
+      "imports": [
+        "GaussianTest",
+        "FleetArithmeticContinuity"
+      ],
+      "lines": 78
+    },
+    "FleetArithmeticContinuity": {
+      "source": "FleetArithmeticContinuity.lean",
+      "sha256": "0d69cb185e89f941dbdf878261e05d37cd818d4e09869a1bd89f03f91188725c",
+      "imports": [
+        "FleetFullLineLinearity",
+        "FleetExponentialFourierBound",
+        "FleetArchimedeanFunctionalBound"
+      ],
+      "lines": 63
+    },
+    "FleetFullLineLinearity": {
+      "source": "FleetFullLineLinearity.lean",
+      "sha256": "4e28880d3707401440a415017d7bcb4dec7876d4f9384e1bc70eca22b59b1929",
+      "imports": [
+        "FleetFullLineArithmetic"
+      ],
+      "lines": 49
+    },
+    "FleetFullLineArithmetic": {
+      "source": "FleetFullLineArithmetic.lean",
+      "sha256": "49cc7584dc48051b565d20012743f26c82fc69f3967f2cca1b98a1bae7be8bcf",
+      "imports": [
+        "FleetFullLineFourier",
+        "FleetPrimeFunctionalBound",
+        "FleetStandardExplicitFormula"
+      ],
+      "lines": 43
+    },
+    "FleetFullLineFourier": {
+      "source": "FleetFullLineFourier.lean",
+      "sha256": "bad13ecd5ef7431066a03001b0d93bd4acefb7fc2be81245142d0226215bfccc",
+      "imports": [
+        "FleetFourierLittleO",
+        "Mathlib"
+      ],
+      "lines": 91
+    },
+    "FleetFourierLittleO": {
+      "source": "FleetFourierLittleO.lean",
+      "sha256": "53677e99ea98ca93e5200f7944c3c7c435ec7e9c86442651f2a0b1025cb5b371",
+      "imports": [
+        "TestFunctions",
+        "Mathlib"
+      ],
+      "lines": 69
+    },
+    "FleetPrimeFunctionalBound": {
+      "source": "FleetPrimeFunctionalBound.lean",
+      "sha256": "70872d6d2db36288a1564522a154dfb91e65f09c796213629c0e33677d8203e3",
+      "imports": [
+        "GaussianTraceFormula",
+        "GammaExplicitFormula"
+      ],
+      "lines": 88
+    },
+    "GammaExplicitFormula": {
+      "source": "GammaExplicitFormula.lean",
+      "sha256": "bee099b98365cd20ee4a31c750833e5c9152c24d482959e808511538e519a14b",
+      "imports": [
+        "TraceRealizationRH",
+        "FunctionalEqLogDeriv"
+      ],
+      "lines": 213
+    },
+    "TraceRealizationRH": {
+      "source": "TraceRealizationRH.lean",
+      "sha256": "96e93fd8b4b4c22864ffe4bf287c55b8e8b6cd8aead6e41524024d9c34467c27",
+      "imports": [
+        "GaussianTraceFormula",
+        "OffLineDetection",
+        "Mathlib"
+      ],
+      "lines": 75
+    },
+    "FunctionalEqLogDeriv": {
+      "source": "FunctionalEqLogDeriv.lean",
+      "sha256": "89ae4adb24732aba73aa5b614a3c28fe3727d792e1cac5b7858907551fbcc309",
+      "imports": [
+        "Mathlib"
+      ],
+      "lines": 128
+    },
+    "FleetStandardExplicitFormula": {
+      "source": "FleetStandardExplicitFormula.lean",
+      "sha256": "bbb1c3f037abe80d9f27f32377c162167aeb283eeaf89a9226f4300d0a730d30",
+      "imports": [
+        "FleetKernelGrowth",
+        "FleetGammaContourLimit"
+      ],
+      "lines": 80
+    },
+    "FleetKernelGrowth": {
+      "source": "FleetKernelGrowth.lean",
+      "sha256": "d3f5e11a941f8a15d36de4186ddcef680d328ec6de17ce8145eecc024327341c",
+      "imports": [
+        "FleetGammaGrowth",
+        "FleetTangentBound",
+        "GammaExplicitFormula"
+      ],
+      "lines": 50
+    },
+    "FleetGammaGrowth": {
+      "source": "FleetGammaGrowth.lean",
+      "sha256": "a4aa365bcdd7a624caeea532dadc118b1d908eb259871a691d2a76bbac18b860",
+      "imports": [
+        "FleetGammaIdentification",
+        "FleetDigammaGrowth"
+      ],
+      "lines": 73
+    },
+    "FleetGammaIdentification": {
+      "source": "FleetGammaIdentification.lean",
+      "sha256": "f7a7a11e8bb58b4b5a95ed6a465f2a29c372d0b1587ba30cc110d93c0ef8e905",
+      "imports": [
+        "FleetGammaFiniteProduct",
+        "FleetDigammaSeries",
+        "Mathlib"
+      ],
+      "lines": 58
+    },
+    "FleetGammaFiniteProduct": {
+      "source": "FleetGammaFiniteProduct.lean",
+      "sha256": "e30a1296972e46b27138711752f5939c68c3e52cb377c939e5e895e839c7a19e",
+      "imports": [
+        "Mathlib"
+      ],
+      "lines": 88
+    },
+    "FleetDigammaSeries": {
+      "source": "FleetDigammaSeries.lean",
+      "sha256": "9d67ee018ca539df7602b08fa999ecde0adee16d6596da9203737a0629b1c9d7",
+      "imports": [
+        "Mathlib"
+      ],
+      "lines": 204
+    },
+    "FleetDigammaGrowth": {
+      "source": "FleetDigammaGrowth.lean",
+      "sha256": "b8b509f2221870c916962c7bec401f463fdf0bfc7a247d6d850333b34b40f7fb",
+      "imports": [
+        "FleetDigammaSeries",
+        "Mathlib"
+      ],
+      "lines": 161
+    },
+    "FleetTangentBound": {
+      "source": "FleetTangentBound.lean",
+      "sha256": "ac5ad6b0c8c0cc07f792a52d03a5669fbb35dd611bee136f2ec4c10ca570b8b9",
+      "imports": [
+        "Mathlib"
+      ],
+      "lines": 61
+    },
+    "FleetGammaContourLimit": {
+      "source": "FleetGammaContourLimit.lean",
+      "sha256": "6ec608fefbeb1bd44868c21238e9eadb5e6bcdcf14daff6a2b0c2c0e84d4ec67",
+      "imports": [
+        "FleetGammaContour",
+        "FleetGammaKernel"
+      ],
+      "lines": 181
+    },
+    "FleetGammaContour": {
+      "source": "FleetGammaContour.lean",
+      "sha256": "c27f67a0af7df4263e41df192834a1656b7b729e7bbc697fc1066796361318a3",
+      "imports": [
+        "FleetGammaPole"
+      ],
+      "lines": 131
+    },
+    "FleetGammaPole": {
+      "source": "FleetGammaPole.lean",
+      "sha256": "18ce64a6dcd83cc2b0c74ec2352c2d83036543fb881b8bbc731ef2c40683f7a5",
+      "imports": [
+        "GammaExplicitFormula",
+        "PrincipalPartDischarge"
+      ],
+      "lines": 159
+    },
+    "FleetGammaKernel": {
+      "source": "FleetGammaKernel.lean",
+      "sha256": "247d76dc958f63aef3a224276746a7c4d88c6908e34c2345dfda2efb4ca0661d",
+      "imports": [
+        "GammaExplicitFormula",
+        "FleetGammaDuplication",
+        "FleetGammaConjugation",
+        "FleetGammaReflection"
+      ],
+      "lines": 82
+    },
+    "FleetGammaDuplication": {
+      "source": "FleetGammaDuplication.lean",
+      "sha256": "7500e5692e4b2c741c1a37bceecbfbad6425c8d6df416a7e052bd0119933b7e7",
+      "imports": [
+        "Mathlib"
+      ],
+      "lines": 65
+    },
+    "FleetGammaConjugation": {
+      "source": "FleetGammaConjugation.lean",
+      "sha256": "8a2c41db369039cd8aa33426519a836bb09f9b9f7c184b066a5f76bca6fdba2e",
+      "imports": [
+        "Mathlib"
+      ],
+      "lines": 44
+    },
+    "FleetGammaReflection": {
+      "source": "FleetGammaReflection.lean",
+      "sha256": "40f7026a96c4b314cc529adf49fbddffcd3a235ab0e7695cfdcd1618c40a7ff8",
+      "imports": [
+        "Mathlib"
+      ],
+      "lines": 62
+    },
+    "FleetExponentialFourierBound": {
+      "source": "FleetExponentialFourierBound.lean",
+      "sha256": "ab970273aa00b89d61d0bc5dd88642667652108cb80876f4b7ed8e2d24639eee",
+      "imports": [
+        "FleetFullLineFourier",
+        "FleetExponentialEnvelope"
+      ],
+      "lines": 67
+    },
+    "FleetExponentialEnvelope": {
+      "source": "FleetExponentialEnvelope.lean",
+      "sha256": "686b1693606a34742751aa61493f0b2744c101fdaf845f7371f319fb6f3c8a40",
+      "imports": [
+        "Mathlib"
+      ],
+      "lines": 73
+    },
+    "FleetArchimedeanFunctionalBound": {
+      "source": "FleetArchimedeanFunctionalBound.lean",
+      "sha256": "47eaba1f2bfe183ecef89a8cb38c27c8bcdd3a377fed7fba98da610d797adb7a",
+      "imports": [
+        "FleetStandardExplicitFormula",
+        "LeftLineBound"
+      ],
+      "lines": 123
+    },
+    "FleetRationalBankCriterion": {
+      "source": "FleetRationalBankCriterion.lean",
+      "sha256": "3eeca925cbdf89711c94f121399987c9680cc53bfa12f40354d4368d053ead2b",
+      "imports": [
+        "FleetFiniteGaussianFeasibility",
+        "FleetRationalBanks"
+      ],
+      "lines": 32
+    },
+    "FleetFiniteGaussianFeasibility": {
+      "source": "FleetFiniteGaussianFeasibility.lean",
+      "sha256": "cdc8a5d652d60b0f8031ad503cef40537ed279b51b1151655aae611c1dcb2f39",
+      "imports": [
+        "FleetGaussianCriterion"
+      ],
+      "lines": 44
+    },
+    "FleetGaussianCriterion": {
+      "source": "FleetGaussianCriterion.lean",
+      "sha256": "1e0ca544a22333f9adf17e40b4809bfb461a47e7f2458c0cc86f0cc3e32268cb",
+      "imports": [
+        "FleetGaussianDensity",
+        "FleetArithmeticLinearSpan",
+        "FleetLinearDictionary",
+        "FleetExponentialDictionary"
+      ],
+      "lines": 74
+    },
+    "FleetGaussianDensity": {
+      "source": "FleetGaussianDensity.lean",
+      "sha256": "4f9bc28872346177c990c1377e713e7ae9ffda4e4e5866d0afae19350b10d5d4",
+      "imports": [
+        "FleetGaussianUntwist",
+        "FleetPeriodicReplacement",
+        "FleetDampedPeriodicApproximation",
+        "FleetGaussianPeriodizationTail",
+        "FleetGaussianFiniteSpan"
+      ],
+      "lines": 56
+    },
+    "FleetGaussianUntwist": {
+      "source": "FleetGaussianUntwist.lean",
+      "sha256": "bb79ed3dc8803efe77770e62ef786caf6f02c23b6841390a157f1e768e5fe39e",
+      "imports": [
+        "FleetGaussianDictionaryMember",
+        "FleetCompactExponentialBound"
+      ],
+      "lines": 51
+    },
+    "FleetCompactExponentialBound": {
+      "source": "FleetCompactExponentialBound.lean",
+      "sha256": "ff7c4967a410151b7da8b218872c003da16cada8bc11b6147f418dc7dcb6a1a2",
+      "imports": [
+        "FleetExponentialEnvelope",
+        "TestFunctions",
+        "Mathlib"
+      ],
+      "lines": 63
+    },
+    "FleetPeriodicReplacement": {
+      "source": "FleetPeriodicReplacement.lean",
+      "sha256": "07534fb84c22b442d51a956104f039577d23d468653607f5ac276ddfba292109",
+      "imports": [
+        "FleetSmoothPeriodization",
+        "FleetPeriodizationSupport"
+      ],
+      "lines": 50
+    },
+    "FleetSmoothPeriodization": {
+      "source": "FleetSmoothPeriodization.lean",
+      "sha256": "9a1c6b1d0cd1b2ca67f807d2f807d2ac9f7e28dcb673342b1eb1c685c582b699",
+      "imports": [
+        "Mathlib"
+      ],
+      "lines": 132
+    },
+    "FleetPeriodizationSupport": {
+      "source": "FleetPeriodizationSupport.lean",
+      "sha256": "089dc8a0e837e916e0685877498edc9e67c41067550ebef4c1fa749f4d014e01",
+      "imports": [
+        "Mathlib"
+      ],
+      "lines": 79
+    },
+    "FleetDampedPeriodicApproximation": {
+      "source": "FleetDampedPeriodicApproximation.lean",
+      "sha256": "b874da51c0b4502dad0525ef03d7861c0664aa774d8e761d63f4df2b723ec713",
+      "imports": [
+        "FleetPeriodicC2Density",
+        "FleetGaussianMultiplier"
+      ],
+      "lines": 64
+    },
+    "FleetPeriodicC2Density": {
+      "source": "FleetPeriodicC2Density.lean",
+      "sha256": "fc81f8f252ffc274839140e9e2a23138e0d45252259e35bc77747d73dd1ca0bc",
+      "imports": [
+        "FleetTrigDensity"
+      ],
+      "lines": 132
+    },
+    "FleetTrigDensity": {
+      "source": "FleetTrigDensity.lean",
+      "sha256": "f79585fbaf58f7972140d851d1f66b4ad517b1cbe6feb4ec0773adad9f1a1d7e",
+      "imports": [
+        "FleetTrigPrimitive",
+        "Mathlib"
+      ],
+      "lines": 98
+    },
+    "FleetTrigPrimitive": {
+      "source": "FleetTrigPrimitive.lean",
+      "sha256": "ea627ea030b6977fa7907242172cfc1bc0639f2e580bd801f87519d95bfccd84",
+      "imports": [
+        "FleetPeriodicApproximation",
+        "Mathlib"
+      ],
+      "lines": 76
+    },
+    "FleetPeriodicApproximation": {
+      "source": "FleetPeriodicApproximation.lean",
+      "sha256": "7c776705f8dd3dce4d6b833e27ef55759134e1c61c87202f771b43dd73a0a903",
+      "imports": [
+        "Mathlib"
+      ],
+      "lines": 73
+    },
+    "FleetGaussianMultiplier": {
+      "source": "FleetGaussianMultiplier.lean",
+      "sha256": "5dc5fc45e6a369c6f964fe74379cdf52979078ebcf48fd818f4f1e6f788a9153",
+      "imports": [
+        "FleetGaussianDictionaryMember"
+      ],
+      "lines": 128
+    },
+    "FleetGaussianPeriodizationTail": {
+      "source": "FleetGaussianPeriodizationTail.lean",
+      "sha256": "baf8e714cd7b18fd8b5803de08a67ea73228e195a13eac5d085b16d1c7a83a19",
+      "imports": [
+        "FleetGaussianEnvelopeTail",
+        "FleetArithmeticContinuity",
+        "FleetGaussianMultiplier"
+      ],
+      "lines": 119
+    },
+    "FleetGaussianEnvelopeTail": {
+      "source": "FleetGaussianEnvelopeTail.lean",
+      "sha256": "6b62fe03f888af966f4cb7a6c43d7e6187483cbb43b7040570c5627f3b9f6579",
+      "imports": [
+        "Mathlib"
+      ],
+      "lines": 58
+    },
+    "FleetGaussianFiniteSpan": {
+      "source": "FleetGaussianFiniteSpan.lean",
+      "sha256": "d966f82facd0c1a5329116e9be2fb7c507e0286971fae4ad220ec2c1b109eb85",
+      "imports": [
+        "FleetGaussianDictionaryMember",
+        "FleetExponentialSpace",
+        "FleetArithmeticDifference",
+        "FleetTrigPrimitive"
+      ],
+      "lines": 70
+    },
+    "FleetExponentialSpace": {
+      "source": "FleetExponentialSpace.lean",
+      "sha256": "4fd1ebaa481c5ee3197477c10a59887c35009a0399c7ab46f267f6bb2d77ddc3",
+      "imports": [
+        "FleetArithmeticContinuity"
+      ],
+      "lines": 71
+    },
+    "FleetArithmeticDifference": {
+      "source": "FleetArithmeticDifference.lean",
+      "sha256": "68ed197707f064cb606e9bb7a74322573355815f33065beb9dedc9e93ea8a6d2",
+      "imports": [
+        "FleetArithmeticContinuity"
+      ],
+      "lines": 62
+    },
+    "FleetArithmeticLinearSpan": {
+      "source": "FleetArithmeticLinearSpan.lean",
+      "sha256": "2bb4336e421be82fba1a038ddf7f216ffd3bcf490907e67cee4a73aeb4ed0516",
+      "imports": [
+        "FleetArithmeticDifference",
+        "FleetExponentialSpace"
+      ],
+      "lines": 67
+    },
+    "FleetLinearDictionary": {
+      "source": "FleetLinearDictionary.lean",
+      "sha256": "202480003cdec753353c750cb19a4264979541eea98d2bb7eded03db44dd518d",
+      "imports": [
+        "FleetApproximationTransfer"
+      ],
+      "lines": 29
+    },
+    "FleetApproximationTransfer": {
+      "source": "FleetApproximationTransfer.lean",
+      "sha256": "20abda63bbdfd581343e25eace895b4fa66575a434891dda417863230fd040b9",
+      "imports": [
+        "FleetFiniteSpectrumCompactness"
+      ],
+      "lines": 74
+    },
+    "FleetFiniteSpectrumCompactness": {
+      "source": "FleetFiniteSpectrumCompactness.lean",
+      "sha256": "cc93afa084347e33f5cf70f40a837425acc4cb57ff6cab411d46c1d267889b53",
+      "imports": [
+        "FleetEncodedAtoms",
+        "FleetSlotLimit",
+        "FleetFiniteApproximation"
+      ],
+      "lines": 61
+    },
+    "FleetEncodedAtoms": {
+      "source": "FleetEncodedAtoms.lean",
+      "sha256": "3893333b989f05fbe3bc4f30b69b23c9866c0ceb9d5de1af7a5dc0182d18b16f",
+      "imports": [
+        "FleetOrderedAtoms",
+        "FleetRealCompactification"
+      ],
+      "lines": 49
+    },
+    "FleetOrderedAtoms": {
+      "source": "FleetOrderedAtoms.lean",
+      "sha256": "8d1c53cdd6e4e33afc10d26622f88decaf85f1a3f5ed1c6af35d8d58382be48f",
+      "imports": [
+        "FleetAtomicLimit",
+        "Mathlib"
+      ],
+      "lines": 64
+    },
+    "FleetAtomicLimit": {
+      "source": "FleetAtomicLimit.lean",
+      "sha256": "45f5e16e9bbcc9c10c9674fa1d243c9fc02fb7d5de73833bd74307c39049b9a3",
+      "imports": [
+        "Mathlib"
+      ],
+      "lines": 204
+    },
+    "FleetRealCompactification": {
+      "source": "FleetRealCompactification.lean",
+      "sha256": "99d46d766cc935cec2fdd69f1e692d4e54d98fb46c8696ec381229d54f73d40a",
+      "imports": [
+        "Mathlib"
+      ],
+      "lines": 83
+    },
+    "FleetSlotLimit": {
+      "source": "FleetSlotLimit.lean",
+      "sha256": "f8afae8a2ba73ade5209662b2a91261dc0a7332fb0ef4f8f14a510913c347d05",
+      "imports": [
+        "FleetPrefixMeasure",
+        "FleetRealCompactification",
+        "FleetCompactSlots"
+      ],
+      "lines": 108
+    },
+    "FleetPrefixMeasure": {
+      "source": "FleetPrefixMeasure.lean",
+      "sha256": "137552f2637c6557caae5f35103b16d526d4b09b28f96a17a6dbcd2289daddb3",
+      "imports": [
+        "Mathlib"
+      ],
+      "lines": 111
+    },
+    "FleetCompactSlots": {
+      "source": "FleetCompactSlots.lean",
+      "sha256": "21307b279b3e0d0990ffceafd1b833023a5351f6535af6cb05ac366fd1b37ea2",
+      "imports": [
+        "FleetAtomicLimit"
+      ],
+      "lines": 42
+    },
+    "FleetFiniteApproximation": {
+      "source": "FleetFiniteApproximation.lean",
+      "sha256": "8507e4539d80262e506f0f95ec3388d440db7958c5c134edd07b0184702b37fe",
+      "imports": [
+        "FleetWeightedAtomicClosure"
+      ],
+      "lines": 49
+    },
+    "FleetWeightedAtomicClosure": {
+      "source": "FleetWeightedAtomicClosure.lean",
+      "sha256": "89ae10952feafbd53af1ab22060c1a147a9c6f5ee90a976361507284417ef930",
+      "imports": [
+        "FleetAtomicGluing",
+        "FleetLocalMeasureIdentity",
+        "FleetGlobalRealization"
+      ],
+      "lines": 61
+    },
+    "FleetAtomicGluing": {
+      "source": "FleetAtomicGluing.lean",
+      "sha256": "30b3968b5bfa8733afc5a650e1d63cd3076d9eae9472838c62fa663297da19de",
+      "imports": [
+        "Mathlib"
+      ],
+      "lines": 48
+    },
+    "FleetLocalMeasureIdentity": {
+      "source": "FleetLocalMeasureIdentity.lean",
+      "sha256": "f9d5f01d1a3dc28b1eff338153996c2f603af6838f9099793616577c4cccb2f5",
+      "imports": [
+        "FleetLocalAtomicLimit"
+      ],
+      "lines": 124
+    },
+    "FleetLocalAtomicLimit": {
+      "source": "FleetLocalAtomicLimit.lean",
+      "sha256": "36535e42c99d75352342c62cee11c23ee2f2cc8937b52e8faef2936c67e3c34a",
+      "imports": [
+        "FleetAtomicLimit"
+      ],
+      "lines": 116
+    },
+    "FleetGlobalRealization": {
+      "source": "FleetGlobalRealization.lean",
+      "sha256": "3c6306fa52f63dc7a27a95afc01a8a7c45d8fba3c92875aec77abb52501fa24f",
+      "imports": [
+        "FleetSpectralTraceLimit",
+        "FleetStandardExplicitFormula"
+      ],
+      "lines": 53
+    },
+    "FleetSpectralTraceLimit": {
+      "source": "FleetSpectralTraceLimit.lean",
+      "sha256": "cd0e574fc4ea8592ca70f3e6cc18160bfaf8f619cd88d8f9e7aa5df95747cf7c",
+      "imports": [
+        "FleetWeightedTrace",
+        "FleetFourierLittleO",
+        "GammaExplicitFormula"
+      ],
+      "lines": 52
+    },
+    "FleetWeightedTrace": {
+      "source": "FleetWeightedTrace.lean",
+      "sha256": "aa945aeb9111476e8b43f834d2b0c4966cb13673d40d4bb560a0381412159865",
+      "imports": [
+        "Mathlib"
+      ],
+      "lines": 188
+    },
+    "FleetExponentialDictionary": {
+      "source": "FleetExponentialDictionary.lean",
+      "sha256": "2b3f3cfaa7a448d861f7a1bdd1f126a56ca5eb6712b56243d083a828a7cd38e6",
+      "imports": [
+        "FleetArithmeticDifference",
+        "FleetCompactExponentialBound",
+        "FleetApproximationTransfer"
+      ],
+      "lines": 53
+    },
+    "FleetRationalBanks": {
+      "source": "FleetRationalBanks.lean",
+      "sha256": "d613e453c77d704d8fcc54df8576187ec92422acf40b41828181e29a764bdb80",
+      "imports": [
+        "Mathlib"
+      ],
+      "lines": 57
+    },
+    "FleetSquareBank": {
+      "source": "FleetSquareBank.lean",
+      "sha256": "c694f4daea96e235f8059857a5f15757e85a80598503c553c717b5f1321a2bab",
+      "imports": [
+        "FleetPrimeTarget"
+      ],
+      "lines": 99
+    }
+  }
+}

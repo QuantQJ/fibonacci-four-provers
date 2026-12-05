@@ -1,0 +1,13 @@
+{
+  "status": "verified",
+  "source": "~/TheQuantum/fibonacci-formal/HOLLight/phi_spectral.ml",
+  "system": "hol_light",
+  "checked_at": "2026-12-03T20:50:05.176111+00:00",
+  "source_sha256": "169514811ab9c4db1cda45df73abe167d4708c98fc456d1024f85b689929b20e",
+  "version": "HOL Light version 3.1.0+ (commit ff7ffc7342651e8d367e83fb3e6d8bf9ffdb4c10)",
+  "command": [
+    "~/hol-light/hol.sh"
+  ],
+  "exit_code": 0,
+  "log": "~/fibonacci-review-2026-12-03/release-evidence/hol_light.log"
+}

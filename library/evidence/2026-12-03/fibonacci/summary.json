@@ -1,0 +1,82 @@
+{
+  "systems": {
+    "lean4": {
+      "status": "verified",
+      "source": "Lean/Fibonacci_Diagonalization.lean",
+      "system": "lean4",
+      "example": "fibonacci",
+      "checked_at": "2026-12-04T13:15:21.321120+00:00",
+      "source_sha256": "8c2e6c5263fdc096f45c00edd44a43ba120150f56bce9043d539a0121e36689d",
+      "dependency_manifest_sha256": "0f6d21f04613c441c3bfebb195894ee4cc5d47c31a8578764247383ec368dc7f",
+      "version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "~/lean-toolchains/lean-4.35.0-darwin_aarch64/bin/lake",
+        "env",
+        "lean",
+        "/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-xwfpf1aa/Fibonacci.lean"
+      ],
+      "build_seconds": 29.821,
+      "exit_code": 0,
+      "log": "library/evidence/2026-12-03/fibonacci/lean4.log"
+    },
+    "coq": {
+      "status": "verified",
+      "source": "Coq/Fibonacci_Diagonalization.v",
+      "system": "coq",
+      "example": "fibonacci",
+      "checked_at": "2026-12-04T13:13:14.760189+00:00",
+      "source_sha256": "a7cf7743f8c0f6549eb571e6a860b4652650cc5876ed34e94e6665477b1ee374",
+      "version": "The Rocq Prover, version 9.1.1\ncompiled with OCaml 5.4.0",
+      "command": [
+        "/opt/homebrew/bin/coqc",
+        "/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-fqpdt5li/Fibonacci.v"
+      ],
+      "build_seconds": 4.374,
+      "exit_code": 0,
+      "assumptions": [
+        "ClassicalDedekindReals.sig_forall_dec",
+        "ClassicalDedekindReals.sig_not_dec",
+        "FunctionalExtensionality.functional_extensionality_dep"
+      ],
+      "log": "library/evidence/2026-12-03/fibonacci/coq.log"
+    },
+    "isabelle": {
+      "status": "verified",
+      "source": "Isabelle/Certification.thy",
+      "system": "isabelle",
+      "example": "fibonacci",
+      "checked_at": "2026-12-04T13:12:54.140925+00:00",
+      "source_sha256": "4b4e2fe981ea8107dc539a2f1b7492ed443915ac56c143952a3ac81fd16e6d93",
+      "version": "Isabelle2025-2",
+      "command": [
+        "isabelle",
+        "build",
+        "-c",
+        "-D",
+        "/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-kn8_mvb5"
+      ],
+      "build_seconds": 4.881,
+      "exit_code": 0,
+      "log": "library/evidence/2026-12-03/fibonacci/isabelle.log"
+    },
+    "hol_light": {
+      "status": "verified",
+      "source": "HOLLight/phi_spectral.ml",
+      "system": "hol_light",
+      "example": "fibonacci",
+      "checked_at": "2026-12-04T13:14:39.981701+00:00",
+      "source_sha256": "15c7c1528919cf8212f8b33bf10094ee1820a8664ec808ecd1a0ce9ed0cbafe6",
+      "version": "HOL Light version 3.1.0+ (commit ff7ffc7342651e8d367e83fb3e6d8bf9ffdb4c10)",
+      "command": [
+        "~/hol-light/hol.sh"
+      ],
+      "build_seconds": 42.393,
+      "exit_code": 0,
+      "log": "library/evidence/2026-12-03/fibonacci/hol_light.log"
+    }
+  },
+  "verified_systems": 4,
+  "triple_certified": true,
+  "meaning": "Selected source builds and declared dependency audits passed only where status is verified. See library/README.md and COVERAGE.md for statement coverage.",
+  "example": "fibonacci"
+}

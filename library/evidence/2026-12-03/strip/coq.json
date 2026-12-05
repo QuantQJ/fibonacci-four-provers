@@ -1,0 +1,20 @@
+{
+  "status": "verified",
+  "source": "library/strip/Rocq/Example.v",
+  "system": "coq",
+  "example": "strip",
+  "checked_at": "2026-12-04T07:00:05.339252+00:00",
+  "source_sha256": "43276d6564b6b18ccc43879bd2a7249b156ae50fa0aa146e9f158389cccd374c",
+  "version": "The Rocq Prover, version 9.1.1\ncompiled with OCaml 5.4.0",
+  "command": [
+    "coqc",
+    "/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-cegbtcf1/Fibonacci.v"
+  ],
+  "build_seconds": 1.315,
+  "exit_code": 0,
+  "assumptions": [
+    "ClassicalDedekindReals.sig_forall_dec",
+    "FunctionalExtensionality.functional_extensionality_dep"
+  ],
+  "log": "library/evidence/2026-12-03/strip/coq.log"
+}

@@ -1,0 +1,7 @@
+__pycache__/
+.lake/
+*.vo
+*.vok
+*.vos
+*.glob
+.DS_Store

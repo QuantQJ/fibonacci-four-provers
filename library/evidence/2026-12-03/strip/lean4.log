@@ -1,0 +1,7 @@
+'CrossProverStrip.reflected_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossProverStrip.quasi_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossProverStrip.decay_improvement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossProverStrip.off_line_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossProverStrip.centered_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossProverStrip.three_quarters_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+

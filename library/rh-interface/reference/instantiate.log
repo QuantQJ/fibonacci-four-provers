@@ -1,0 +1,2 @@
+'RHInterfaceReference.heat_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RHInterfaceReference.arithmetic_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]

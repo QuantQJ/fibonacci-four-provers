@@ -1,0 +1,72 @@
+{
+  "example": "rh-phase",
+  "systems": {
+    "lean4": {
+      "status": "verified",
+      "source": "~/rh-cross-prover-release/library/rh-phase/Lean/Example.lean",
+      "system": "lean4",
+      "example": "rh-phase",
+      "checked_at": "2026-12-04T13:25:31.966207+00:00",
+      "source_sha256": "4f632f8ee291256e4a0e0d60ae4a4a59a2ea7451286eb9963a6f6b1921f7e3d7",
+      "dependency_manifest_sha256": "0f6d21f04613c441c3bfebb195894ee4cc5d47c31a8578764247383ec368dc7f",
+      "version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+      "command": [
+        "~/lean-toolchains/lean-4.35.0-darwin_aarch64/bin/lake",
+        "env",
+        "lean",
+        "/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-de_ty7i5/Fibonacci.lean"
+      ],
+      "exit_code": 0,
+      "log": "library/evidence/2026-12-04/rh-phase/lean4.log"
+    },
+    "coq": {
+      "status": "verified",
+      "source": "~/rh-cross-prover-release/library/rh-phase/Rocq/Example.v",
+      "system": "coq",
+      "example": "rh-phase",
+      "checked_at": "2026-12-04T13:24:37.108600+00:00",
+      "source_sha256": "d07c1f90c821131b990a9cdde622a5b4d22bb5c793e445003af339c0e1ab6be0",
+      "version": "The Rocq Prover, version 9.1.1\ncompiled with OCaml 5.4.0",
+      "command": [
+        "coqc",
+        "/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-1awwggy6/Fibonacci.v"
+      ],
+      "exit_code": 0,
+      "allowed_standard_assumptions": [
+        "ClassicalDedekindReals.sig_forall_dec",
+        "ClassicalDedekindReals.sig_not_dec",
+        "Classical_Prop.classic",
+        "FunctionalExtensionality.functional_extensionality_dep"
+      ],
+      "assumptions": [
+        "ClassicalDedekindReals.sig_forall_dec",
+        "ClassicalDedekindReals.sig_not_dec",
+        "Classical_Prop.classic",
+        "FunctionalExtensionality.functional_extensionality_dep"
+      ],
+      "log": "library/evidence/2026-12-04/rh-phase/coq.log"
+    },
+    "isabelle": {
+      "status": "verified",
+      "source": "~/rh-cross-prover-release/library/rh-phase/Isabelle/Example.thy",
+      "system": "isabelle",
+      "example": "rh-phase",
+      "checked_at": "2026-12-04T13:24:38.938128+00:00",
+      "source_sha256": "74a3f1910c30cb8d63ba772a88a250e48ef941f6b481ca16c03ab0836e9217f1",
+      "version": "Isabelle2025-2",
+      "command": [
+        "isabelle",
+        "build",
+        "-c",
+        "-D",
+        "/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-qbqnqhom"
+      ],
+      "exit_code": 0,
+      "log": "library/evidence/2026-12-04/rh-phase/isabelle.log"
+    }
+  },
+  "verified_systems": 3,
+  "triple_certified": true,
+  "verification_scope": "analytic_lemma",
+  "meaning": "Four real cosine/exponential statements checked. The actual Gaussian upper estimate remains a hypothesis; no full independent RH criterion verification."
+}

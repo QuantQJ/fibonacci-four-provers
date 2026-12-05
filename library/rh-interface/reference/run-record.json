@@ -1,0 +1,16 @@
+{
+  "scope": "Imported dependency audit and actual Lean instantiation; not a full dependency rebuild",
+  "exit_codes": {
+    "Audit.lean": 0,
+    "Instantiate.lean": 0
+  },
+  "sources": {
+    "Audit.lean": "ce6d13e6ec17ac0f7ac87b9fc0295dd5730f50b7205d9e346f19f549b6d1f472",
+    "Instantiate.lean": "4fd10e121aae6d8f953aec9d076cc97b119ef8002bb95d8a663fa3403b21fefe"
+  },
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

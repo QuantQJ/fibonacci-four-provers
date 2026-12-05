@@ -1,0 +1,19 @@
+{
+  "status": "verified",
+  "source": "library/determinants/Isabelle/Example.thy",
+  "system": "isabelle",
+  "example": "determinants",
+  "checked_at": "2026-12-04T13:03:20.556815+00:00",
+  "source_sha256": "f3a41471d349ee698b0007f54060504d586d2fecf78bfd510b8a59e3b32b69ac",
+  "version": "Isabelle2025-2",
+  "command": [
+    "isabelle",
+    "build",
+    "-c",
+    "-D",
+    "/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-_54bmd9f"
+  ],
+  "build_seconds": 5.512,
+  "exit_code": 0,
+  "log": "library/evidence/2026-12-03/determinants/isabelle.log"
+}

@@ -1,0 +1,15 @@
+{
+  "status": "verified",
+  "source": "library/pell/HOLLight/Example.ml",
+  "system": "hol_light",
+  "example": "pell",
+  "checked_at": "2026-12-04T17:01:50.198484+00:00",
+  "source_sha256": "f11b00a7e72cfc28f39bf8ca7b76740f5dd60c8b4f7a21c8aa18144f81cbc8ac",
+  "version": "HOL Light version 3.1.0+ (commit ff7ffc7342651e8d367e83fb3e6d8bf9ffdb4c10)",
+  "command": [
+    "~/hol-light/hol.sh"
+  ],
+  "build_seconds": 59.844,
+  "exit_code": 0,
+  "log": "library/evidence/2026-12-03/pell/hol_light.log"
+}

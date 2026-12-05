@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "Please cite Fibonacci-Formal when using its proof sources, tutorials, or verification records."
+type: software
+title: "Fibonacci-Formal: A Multi-Prover Formalization of Fibonacci, Lucas, and Modular Recurrence Theory in Lean, Rocq, Isabelle, and HOL Light"
+authors:
+  - family-names: Kerr
+    given-names: James C.
+repository-code: "https://github.com/QuantQJ/fibonacci-four-provers"
+license: MIT
+version: "1.0.0"
+abstract: >-
+  Fibonacci-Formal is a machine-checked library of Fibonacci and Lucas mathematics.
+  Its nine collections cover Binet's formulas, golden-ratio arithmetic, recurrence
+  and determinant identities, Pell equations, Zeckendorf representations,
+  reflection bounds, and modular periods. Lean 4, Rocq, Isabelle/HOL and HOL Light each prove the 865 indexed statements
+  across the nine collections. As the positive modulus
+  varies, the Fibonacci pair realizes periods 1, 3, and every even integer from
+  6 onward. The Lucas pair also realizes period 4. Allowing arbitrary coprime
+  initial coordinates realizes every positive period except 2. All four systems
+  verify the ten Fibonacci moduli and twenty Lucas moduli of exact period 24,
+  and the largest such modulus for any nonzero nonnegative pair (a,b),
+  namely 144 times gcd(a+3b,5b). A midpoint test recovers a general pair's
+  exact period from a Fibonacci or Lucas reference period. Further proofs count
+  returning pairs at every even step. Modulo 24, all 576 residue pairs return
+  at step 24, and 504 have their first return there. The archive includes
+  prover sources, theorem correspondence guides, build logs, and SHA-256 source
+  hashes for the recorded builds.
+keywords:
+  - formalized mathematics
+  - Fibonacci numbers
+  - Lucas numbers
+  - Pisano period
+  - Lean 4
+  - Rocq
+  - Isabelle/HOL
+  - HOL Light
+  - Pell equation
+  - Zeckendorf representation

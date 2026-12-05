@@ -1,0 +1,19 @@
+{
+  "status": "verified",
+  "source": "library/periods/Isabelle/Example.thy",
+  "system": "isabelle",
+  "example": "periods",
+  "checked_at": "2026-12-04T17:37:47.370955+00:00",
+  "source_sha256": "6f1c4f7cc2b4c36326dec8539176dd9d86df9be9dd6f40717cf5d04693597b48",
+  "version": "Isabelle2025-2",
+  "command": [
+    "isabelle",
+    "build",
+    "-c",
+    "-D",
+    "/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-qe491sxj"
+  ],
+  "build_seconds": 40.161,
+  "exit_code": 0,
+  "log": "library/evidence/2026-12-03/periods/isabelle.log"
+}

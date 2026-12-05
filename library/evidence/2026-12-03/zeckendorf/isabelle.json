@@ -1,0 +1,19 @@
+{
+  "status": "verified",
+  "source": "library/zeckendorf/Isabelle/Example.thy",
+  "system": "isabelle",
+  "example": "zeckendorf",
+  "checked_at": "2026-12-04T12:58:24.093273+00:00",
+  "source_sha256": "911e88818ecbc6967df78a834c03292d3049b7811aa93f624aab0e3d288d7ef1",
+  "version": "Isabelle2025-2",
+  "command": [
+    "isabelle",
+    "build",
+    "-c",
+    "-D",
+    "/var/folders/lz/y00wlmzs4svgkj4wtft6z9qc0000gn/T/fibonacci-check-hjz23us7"
+  ],
+  "build_seconds": 23.481,
+  "exit_code": 0,
+  "log": "library/evidence/2026-12-03/zeckendorf/isabelle.log"
+}
