@@ -106,3 +106,8 @@ Its interactive process can exit zero after proof errors. The runner therefore a
 These tools execute **trusted local source**. They are not a sandbox for arbitrary Lean metaprograms, Isabelle ML or OCaml. Official cached Mathlib dependency artifacts may be reused; this does not rebuild or independently validate every dependency.
 
 License: MIT, as in the original Fibonacci-Formal project. Upstream proof-assistant and library dependencies retain their respective licenses and attribution.
+
+## Feedback
+
+- If you know an earlier statement, proof or formalization of a result here, please [open an issue](https://github.com/QuantQJ/fibonacci-four-provers/issues/new) with the reference.
+- Reports of an error, a gap in a proof, or a statement that does not say what this README claims are welcome the same way.
